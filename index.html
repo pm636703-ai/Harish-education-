@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Trade With Munaaf</title>
+
+    <!-- Meta Pixel Code (सही जगह: head के अंदर) -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;
+    n.push=n;
+    n.loaded=!0;
+    n.version='2.0';
+    n.queue=[];
+    t=b.createElement(e);
+    t.async=!0;
+    t.src=v;
+    s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)
+    }(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+
+    fbq('init', '1450268956955156');
+    fbq('track', 'PageView');
+    </script>
+
+    <noscript>
+    <img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1450268956955156&ev=PageView&noscript=1"/>
+    </noscript>
+    <!-- End Meta Pixel Code -->
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Noto+Sans+Devanagari:wght@400;500&family=Noto+Color+Emoji&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: #000000;
+            color: #ffffff;
+            font-family: 'Roboto', 'Noto Sans Devanagari', 'Noto Color Emoji', sans-serif;
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 14px;
+            height: 100dvh;
+        }
+
+        /* कार्ड कंटेंट के हिसाब से फिट */
+        .card {
+            width: 100%;
+            max-width: 390px;
+            height: auto;
+            background-color: #02080d;
+            border-radius: 34px;
+            border: 2px solid #00c3ff;
+            box-shadow: 
+                0 0 14px rgba(0, 195, 255, 0.45),
+                inset 0 0 10px rgba(0, 195, 255, 0.08);
+            padding: 22px 20px 16px 20px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        /* Profile Circle */
+        .avatar-wrapper {
+            width: 105px;
+            height: 105px;
+            margin: 0 auto 12px auto;
+            border-radius: 50%;
+            padding: 2.5px;
+            background: #00d0ff;
+            box-shadow: 
+                0 0 16px rgba(0, 208, 255, 0.95),
+                0 0 30px rgba(0, 180, 255, 0.55);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .avatar-inner {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            overflow: hidden;
+            background-color: #0b1620;
+            border: 2px solid #02080d;
+        }
+
+        .avatar-inner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Title */
+        .title {
+            font-size: 19px;
+            font-weight: 700;
+            color: #ffffff;
+            letter-spacing: 0.5px;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        /* Features List */
+        .features {
+            list-style: none;
+            text-align: left;
+            margin-bottom: 12px;
+            padding: 0 4px;
+        }
+
+        .features li {
+            display: flex;
+            align-items: center;
+            padding: 9px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            font-size: 13.5px;
+            color: #e4e7eb;
+            font-weight: 400;
+        }
+
+        .features li:last-child {
+            border-bottom: none;
+        }
+
+        .icon-box {
+            width: 22px;
+            font-size: 15px;
+            margin-right: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        /* Subtitle */
+        .subtitle {
+            font-size: 12.5px;
+            color: #e2e6ea;
+            margin-bottom: 10px;
+            font-weight: 400;
+        }
+
+        /* Gradient CTA Button */
+        .btn-telegram {
+            display: block;
+            width: 100%;
+            padding: 12px 0;
+            border-radius: 50px;
+            background: linear-gradient(90deg, #00e0ff 0%, #3b82f6 50%, #8a5cf6 100%);
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0.4px;
+            box-shadow: 0 0 14px rgba(0, 224, 255, 0.45);
+            margin-bottom: 10px;
+        }
+
+        /* Hindi Text */
+        .hindi-quote {
+            font-family: 'Noto Sans Devanagari', sans-serif;
+            font-size: 13px;
+            line-height: 1.45;
+            color: #cbd2d9;
+            margin-bottom: 10px;
+            padding: 0 4px;
+        }
+
+        /* Advertise Box */
+        .ad-box {
+            border: 1px solid rgba(0, 195, 255, 0.22);
+            border-radius: 12px;
+            padding: 8px;
+            margin-bottom: 10px;
+            font-size: 11.5px;
+            color: #8b949e;
+            background: rgba(0, 195, 255, 0.02);
+        }
+
+        .ad-box span {
+            color: #00c3ff;
+            font-weight: 700;
+        }
+
+        /* Footer */
+        .footer {
+            font-size: 9.5px;
+            color: #525d68;
+            line-height: 1.5;
+        }
+
+        .footer a {
+            color: #525d68;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <!-- Profile Image -->
+        <div class="avatar-wrapper">
+            <div class="avatar-inner">
+                <img src="profile.jpg" alt="harish">
+            </div>
+        </div>
+
+        <!-- Heading -->
+        <h1 class="title">HARISH GOWDA</h1>
+
+        <!-- Features -->
+        <ul class="features">
+            <li>
+                <span class="icon-box">🌐</span>
+                Learning &amp; Educational Sessions
+            </li>
+            <li>
+                <span class="icon-box">📊</span>
+                Market Concepts &amp; Awareness
+            </li>
+            <li>
+                <span class="icon-box">💎</span>
+                Chart Reading Concepts
+            </li>
+            <li>
+                <span class="icon-box">💻</span>
+                Educational Case Discussions
+            </li>
+        </ul>
+
+        <!-- Subtitle -->
+        <p class="subtitle">Join our learning community and grow your knowledge</p>
+
+        <!-- Button -->
+        <a href="https://telegram.dog/+675nykTzc3FlODY1" class="btn-telegram" target="_blank">JOIN TELEGRAM</a>
+
+        <!-- Hindi Quote -->
+        <p class="hindi-quote">
+            नियत अच्छी और मेहनत सच्ची हो, तो कामयाबी जरूर मिलती<br>है।
+        </p>
+
+        <!-- Advertise Box -->
+        <div class="ad-box">
+            This Channel Advertise By <span>AD HARISH AGENCY</span>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <div><a href="#">Terms</a> | <a href="#">Privacy</a> | <a href="#">Disclaimer</a></div>
+            <div>This site is not part of Facebook™ or endorsed by Facebook™.</div>
+        </div>
+    </div>
+
+</body>
+</html>
